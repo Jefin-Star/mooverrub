@@ -7,24 +7,6 @@ interface HeroProps {
   onGetQuote: () => void;
 }
 
-const KEY_METRICS = [
-  {
-    value: '11 Flooring Lines',
-    detail: 'Gym, commercial, livestock, drainage & kids surfaces',
-  },
-  {
-    value: '6mm – 30mm',
-    detail: 'Precision thickness options for every impact load',
-  },
-  {
-    value: 'Custom Cut Sizes',
-    detail: 'Tailored dimensions and continuous roll lengths',
-  },
-  {
-    value: 'All-Over India',
-    detail: 'Direct manufacturing dispatch & nationwide logistics',
-  },
-];
 
 export const Hero: React.FC<HeroProps> = ({ onExploreProducts, onGetQuote }) => {
   const [heroImgError, setHeroImgError] = useState(false);
@@ -40,7 +22,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreProducts, onGetQuote }) => 
           <div className="flex flex-col justify-between lg:col-span-6">
             <div>
               <p className="text-xs font-semibold tracking-wider text-[#0E7A84] uppercase">
-                Mooverrub Rubber Manufacturing &amp; Flooring
+                Moover Rubber Products
               </p>
 
               <h1
@@ -51,13 +33,11 @@ export const Hero: React.FC<HeroProps> = ({ onExploreProducts, onGetQuote }) => 
                   textWrap: 'balance',
                 }}
               >
-                Engineered rubber flooring built for heavy impact.
+                Strength beneath every step.
               </h1>
 
               <p className="mt-5 max-w-xl text-base leading-relaxed text-[#334E5E] sm:text-lg">
-                Mooverrub supplies high-density gym mats, EPDM rolls, interlocking tiles,
-                livestock cow mats, drainage mats, and entrance systems across India.
-                Built for commercial gyms, industrial facilities, farms, and modern spaces.
+                Reliable, high-grip rubber flooring solutions for dairy farms, fitness centers, and commercial spaces.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -94,7 +74,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreProducts, onGetQuote }) => 
             {!heroImgError ? (
               <img
                 src={BRAND_CONTACT.heroImagePath}
-                alt="Commercial fitness facility fitted with Mooverrub high-density black rubber flooring"
+                alt="Commercial fitness facility fitted with Moover high-density black rubber flooring"
                 referrerPolicy="no-referrer"
                 onError={() => setHeroImgError(true)}
                 className="h-full w-full object-cover"
@@ -103,7 +83,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreProducts, onGetQuote }) => 
               <div className="flex h-full min-h-[320px] flex-col items-center justify-center bg-gradient-to-br from-[#0D2B3B] via-[#133C50] to-[#286688] p-8 text-center text-white">
                 <ShieldCheck className="h-12 w-12 text-[#1AA3AE]" />
                 <p className="mt-4 font-display text-xl font-semibold">
-                  Mooverrub Commercial Flooring Systems
+                  Moover Commercial Flooring Systems
                 </p>
                 <p className="mt-2 max-w-sm text-sm text-white/80">
                   High-density rubber slabs, EPDM rolls, interlocking tiles, and drainage mats.
@@ -125,19 +105,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreProducts, onGetQuote }) => 
           </div>
         </div>
 
-        {/* Full-width 4-column specification strip below hero split */}
-        <div className="mt-10 grid grid-cols-1 divide-y divide-[#DDE5E9] rounded-xl border border-[#DDE5E9] bg-[#F7F9FA] sm:grid-cols-2 sm:divide-x sm:divide-y-0 lg:grid-cols-4">
-          {KEY_METRICS.map((item) => (
-            <div key={item.value} className="p-5 sm:p-6">
-              <p className="font-display text-lg font-bold tracking-tight text-[#0D2B3B] tabular-nums">
-                {item.value}
-              </p>
-              <p className="mt-1.5 text-sm leading-snug text-[#4A6572]">
-                {item.detail}
-              </p>
-            </div>
-          ))}
-        </div>
+
       </div>
     </section>
   );

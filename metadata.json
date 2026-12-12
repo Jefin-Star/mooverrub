@@ -1,6 +1,6 @@
 {
-  "name": "Mooverrub — Industrial & Commercial Rubber Flooring",
-  "description": "Mooverrub manufactures and supplies high-density gym mats, EPDM rubber rolls, interlocking tiles, cow mats, hollow drainage mats, and entrance flooring with All-Over India delivery.",
+  "name": "Moover — Industrial & Commercial Rubber Flooring",
+  "description": "Moover manufactures and supplies high-density gym mats, EPDM rubber rolls, interlocking tiles, cow mats, hollow drainage mats, and entrance flooring with All-Over India delivery.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

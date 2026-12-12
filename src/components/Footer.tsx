@@ -32,17 +32,17 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
             >
               <img
                 src={BRAND_CONTACT.logoPath}
-                alt="Mooverrub Logo"
+                alt="Moover Logo"
                 referrerPolicy="no-referrer"
                 className="h-8 w-auto object-contain"
               />
               <span className="font-display text-lg font-bold tracking-tight text-[#0D2B3B]">
-                Mooverrub
+                Moover
               </span>
             </a>
 
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-white/75">
-              Mooverrub manufactures and supplies industrial-grade rubber flooring,
+              Moover manufactures and supplies industrial-grade rubber flooring,
               gym mats, EPDM rolls, interlocking tiles, cow mats, drainage mats, and
               entrance solutions engineered for long-term performance.
             </p>
@@ -166,7 +166,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectCategory }) => {
 
         {/* Bottom Legal & Delivery Notice */}
         <div className="mt-12 flex flex-col justify-between gap-4 border-t border-white/15 pt-8 text-xs text-white/65 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Mooverrub. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Moover. All rights reserved.</p>
           <p>
             Rubber Manufacturing &amp; Flooring Supply · All-Over India Delivery
           </p>

@@ -24,20 +24,20 @@ export const Header: React.FC<HeaderProps> = ({ onRequestQuote }) => {
   return (
     <header className="sticky top-0 z-40 border-b border-[#DDE5E9] bg-white">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-8 px-4 py-3 sm:px-6 lg:px-8">
-        {/* Zone 1: Clean unaltered Mooverrub logo + brand wordmark */}
+        {/* Zone 1: Clean unaltered Moover logo + brand wordmark */}
         <a
           href="#home"
           className="flex items-center gap-3 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#1AA3AE]"
-          aria-label="Mooverrub Home"
+          aria-label="Moover Home"
         >
           <img
             src={BRAND_CONTACT.logoPath}
-            alt="Mooverrub Logo"
+            alt="Moover Logo"
             referrerPolicy="no-referrer"
             className="h-9 w-auto object-contain sm:h-10"
           />
           <span className="font-display text-lg font-bold tracking-tight text-[#0D2B3B] sm:text-xl">
-            Mooverrub
+            Moover
           </span>
         </a>
 

@@ -7,7 +7,7 @@ const STRENGTHS = [
     summary:
       'Engineered from dense, vulcanized rubber compounds for superior impact absorption, heavy barbell load resistance, reliable anti-slip traction, and long-term commercial durability.',
     spec: 'Shock absorption · Slip resistance · High density',
-    span: 'lg:col-span-7',
+    span: 'lg:col-span-6',
   },
   {
     index: '02.',
@@ -15,23 +15,15 @@ const STRENGTHS = [
     summary:
       'A complete surface catalog spanning solid top gym slabs, puzzle mats, 4-side interlocking tiles, continuous EPDM rolls, wooden-grain rubber, amoeba traction, hollow drainage, and scraper door mats.',
     spec: '11 specialized profiles · Indoor & wet-zone ready',
-    span: 'lg:col-span-5',
+    span: 'lg:col-span-6',
   },
   {
     index: '03.',
-    title: 'Custom Sizes Available',
-    summary:
-      'Flexible cut dimensions, roll lengths, and calibrated thickness grades from 6mm up to 30mm tailored specifically to gyms, commercial buildings, dairy farms, and residential spaces.',
-    spec: '6mm to 30mm grades · Project-specific cuts',
-    span: 'lg:col-span-5',
-  },
-  {
-    index: '04.',
     title: 'All-Over India Delivery',
     summary:
       'Dependable nationwide dispatch and freight coordination across every state and industrial hub in India—whether ordering a single stall set or full multi-floor commercial gym rolls.',
     spec: 'Pan-India logistics · Retail & B2B bulk dispatch',
-    span: 'lg:col-span-7',
+    span: 'lg:col-span-12',
   },
 ];
 
@@ -51,13 +43,12 @@ export const WhyChooseUs: React.FC = () => {
               className="mt-3 font-display text-2xl font-bold tracking-tight text-[#0D2B3B] sm:text-3xl lg:text-4xl"
               style={{ textWrap: 'balance' }}
             >
-              Built for demanding floors across fitness, industry, and agriculture.
+              Why Moover Rubber Products?
             </h2>
           </div>
 
           <p className="max-w-md text-sm leading-relaxed text-[#4A6572] sm:text-base">
-            Every Mooverrub mat and roll is manufactured for structural consistency,
-            acoustic dampening, and safe footing under daily heavy use.
+            Backed by 9 years of trusted experience, we deliver heavy-duty, quality-tested rubber gym mats, cow mats and commercial flooring built for maximum durability, safety, and long-term value.
           </p>
         </div>
 

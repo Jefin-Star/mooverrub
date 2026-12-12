@@ -114,7 +114,7 @@ export const InquirySection: React.FC<InquirySectionProps> = ({
       items.push('Custom Size Requirements');
     }
     return [
-      `Hello Mooverrub Team,`,
+      `Hello Moover Team,`,
       `Name: ${data.firstName} ${data.lastName}`,
       `Email: ${data.email}`,
       `Phone: ${data.phone}`,
@@ -146,7 +146,7 @@ export const InquirySection: React.FC<InquirySectionProps> = ({
                 Request a Flooring Quote
               </h2>
               <p className="mt-2 text-sm leading-relaxed text-[#4A6572]">
-                Select the Mooverrub products and dimensions you need. Our team responds
+                Select the Moover products and dimensions you need. Our team responds
                 with pricing, thickness recommendations, and dispatch timelines.
               </p>
 
@@ -233,7 +233,7 @@ export const InquirySection: React.FC<InquirySectionProps> = ({
 
                     <a
                       href={`mailto:${BRAND_CONTACT.email}?subject=${encodeURIComponent(
-                        `Mooverrub Flooring Quote Request - ${submitted.firstName} ${submitted.lastName}`
+                        `Moover Flooring Quote Request - ${submitted.firstName} ${submitted.lastName}`
                       )}&body=${encodeURIComponent(buildSummaryText(submitted))}`}
                       className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-[#DDE5E9] bg-white px-5 py-2.5 text-sm font-semibold text-[#0D2B3B] transition-colors hover:bg-[#F7F9FA] whitespace-nowrap shrink-0"
                     >
@@ -549,7 +549,7 @@ export const InquirySection: React.FC<InquirySectionProps> = ({
                   Contact Information
                 </p>
                 <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-white">
-                  Speak directly with Mooverrub
+                  Speak directly with Moover
                 </h2>
                 <p className="mt-3 text-sm leading-relaxed text-white/75">
                   Reach our flooring team by phone, WhatsApp, or email for bulk pricing,

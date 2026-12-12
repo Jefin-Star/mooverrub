@@ -32,7 +32,7 @@ export interface FlooringProduct {
 }
 
 export const BRAND_CONTACT = {
-  company: 'Mooverrub',
+  company: 'Moover',
   email: 'moverrub@gmail.com',
   phoneDisplay: '8075486075',
   phoneHref: 'tel:+918075486075',

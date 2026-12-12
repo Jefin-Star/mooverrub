@@ -138,7 +138,7 @@ export const ProductCatalog: React.FC<ProductCatalogProps> = ({
               No matching flooring products found
             </p>
             <p className="mt-2 text-sm text-[#4A6572]">
-              Try clearing your search query or viewing all 11 Mooverrub flooring lines.
+              Try clearing your search query or viewing all 11 Moover flooring lines.
             </p>
             <button
               type="button"
@@ -194,7 +194,7 @@ const ProductCard: React.FC<ProductCardProps> = ({
         {showPhoto ? (
           <img
             src={product.image}
-            alt={`${product.name} by Mooverrub`}
+            alt={`${product.name} by Moover`}
             referrerPolicy="no-referrer"
             onError={onImageError}
             className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
